@@ -5,7 +5,6 @@ Below is a draft sketch of the UI (wireframe mockup):
 ![Picture of Mid-Fidelity Storyboard](https://github.com/kellia12/Business-Project/blob/main/pictures/Storyboard%20for%20Project.jpeg)
 
 ## List of Essential Functions
-***
 The major functions we chose to do were the log in page, the new user page, the personal information page, the home page, and the game/event page. 
 1. On the log in page, we made sure to include our logo and a short text welcoming our users. There are also text boxes for our users to insert their username and password. There are also two links on this page: the new user link and the log in button/link, "log in," that will move you to the next page.
  
