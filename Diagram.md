@@ -2,7 +2,7 @@ Design artifact for wireframes, class diagrams, and to be used for other artifac
 ***
 # Initial Wireframe Sketch
 Below is a draft sketch of the UI (wireframe mockup):
-[Picture of Mid-Fidelity App] (https://github.com/kellia12/Business-Project/blob/main/pictures/Storyboard%20for%20Project.jpeg)
+[Picture of Mid-Fidelity Storyboard](https://github.com/kellia12/Business-Project/blob/main/pictures/Storyboard%20for%20Project.jpeg)
 
 ## List of Essential Functions
 ***
@@ -17,5 +17,5 @@ The major functions we chose to do were the log in page, the new user page, the 
 
 5. On the game page, the logo is displayed at the top. There is a short text box stating the title of the game (the teams, the date, and the game time). Then there is another text box that states all the options to place bets on. To select the bet, you need to select the circle buttons. Users can select more than one option. Then at the bottom of the screen, there is a "Continue to place bet" link that will take you to another screen where you can choose the amount you want to place. 
 
-##Changes made to convert functions
+## Changes made to convert functions
 ***
