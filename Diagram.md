@@ -2,8 +2,7 @@ Design artifact for wireframes, class diagrams, and to be used for other artifac
 ***
 # Initial Wireframe Sketch
 Below is a draft sketch of the UI (wireframe mockup):
-[Picture of Mid-Fidelity Storyboard]
-(https://github.com/kellia12/Business-Project/blob/main/pictures/Storyboard%20for%20Project.jpeg)
+![Picture of Mid-Fidelity Storyboard](https://github.com/kellia12/Business-Project/blob/main/pictures/Storyboard%20for%20Project.jpeg)
 
 ## List of Essential Functions
 ***
