@@ -19,3 +19,7 @@ The major functions we chose to do were the log in page, the new user page, the 
 
 ## Changes made to convert functions
 ***
+This is not applicable to our project. We have collaborated our ideas to create our first drawing for our project. 
+
+## Pages with items added or removed
+We have added every element to our storyboard, the buttons, links, and text boxes to each screen. 
