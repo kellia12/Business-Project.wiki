@@ -18,7 +18,6 @@ The major functions we chose to do were the log in page, the new user page, the 
 5. On the game page, the logo is displayed at the top. There is a short text box stating the title of the game (the teams, the date, and the game time). Then there is another text box that states all the options to place bets on. To select the bet, you need to select the circle buttons. Users can select more than one option. Then at the bottom of the screen, there is a "Continue to place bet" link that will take you to another screen where you can choose the amount you want to place. 
 
 ## Changes made to convert functions
-***
 This is not applicable to our project. We have collaborated our ideas to create our first drawing for our project. 
 
 ## Pages with items added or removed
