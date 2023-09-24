@@ -1,4 +1,4 @@
-# Blog post 1: 8 steps to Effective Business Analysis 
+# Blog post 1: 8 Steps to Effective Business Analysis 
 
 
 The following is analysis of these following two articles 
