@@ -2,4 +2,4 @@
 Our form uses mostly quantitative data with one qualitative response. We want simple answers from our users. Offering short, quick questions will help us receive more engagement. Use a rating scale when you are wanting to quantify intangible or abstract concepts. Multiple choice is restricted to a single, logical value set. We chose a blue sports background since our app is about sports betting and our name is Big Blue. 
 
 ![](https://github.com/kellia12/Business-Project/blob/main/pictures/Form%20page%201.png)
-https://github.com/kellia12/Business-Project/blob/main/pictures/Form%20page%202.png
+![](https://github.com/kellia12/Business-Project/blob/main/pictures/Form%20page%202.png)
