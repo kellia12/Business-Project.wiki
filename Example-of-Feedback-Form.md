@@ -1,4 +1,4 @@
-1. In this form, we are trying to listen to what our users want and what their experiences are from using the app. We want to know if there are any issues with the app or are there any parts that they love. 
+1. In this form, we are trying to listen to what our users want and what their experiences are from using the app. We want to know if there are any issues with the app or are there any parts that they love and should incorporate for of that feature. 
 Our form uses mostly quantitative data with one qualitative response. We want simple answers from our users. Offering short, quick questions will help us receive more engagement. Use a rating scale when you are wanting to quantify intangible or abstract concepts. Multiple choice is restricted to a single, logical value set. We chose a blue sports background since our app is about sports betting and our name is Big Blue. 
 
 ![](https://github.com/kellia12/Business-Project/blob/main/pictures/Form%20page%201.png)
