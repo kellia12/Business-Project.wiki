@@ -3,3 +3,4 @@ Our form uses mostly quantitative data with one qualitative response. We want si
 
 ![](https://github.com/kellia12/Business-Project/blob/main/pictures/Form%20page%201.png)
 ![](https://github.com/kellia12/Business-Project/blob/main/pictures/Form%20page%202.png)
+![](https://github.com/kellia12/Business-Project/blob/main/pictures/Form%20page%203.png)
