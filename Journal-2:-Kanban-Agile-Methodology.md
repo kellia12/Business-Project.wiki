@@ -24,3 +24,6 @@ I would recommend implementing a hybrid approach to our project that combines fe
 Citations: 
 -	Cohen, E. C. (2022, November 2). Pros & Cons of the kanban method in project management. Project Management Software for Marketing l Workamajig. https://www.workamajig.com/blog/kanban-methodology-guide/pros-cons-kanban-method 
 -	Hoffman, J. (2021, May 27). What are the pros and cons of Kanban?. WisdomPlexus. https://wisdomplexus.com/blogs/pros-cons-kanban/ 
+- Francino, Y. (2016, March 8). Scrum vs. Kanban: How to combine the best of both methods with Scrumban. Retrieved November 8, 2023, from TechBeacon website: https://techbeacon.com/app-dev-testing/scrum-vs-kanban-how-combine-best-both-methods
+
+‌
