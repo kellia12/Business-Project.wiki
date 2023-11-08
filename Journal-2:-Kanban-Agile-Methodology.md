@@ -8,6 +8,7 @@ Some advantages to using Kanban: (Cohen, E)
 - Great for collaboration – makes the whole team work together to convey the ideal outcomes. 
 - Low overheads – supervision of the use of Kanban is easier to work with. 
 - Reduces costs and wastage – helps the flow of work and management, keeping the team engaged. 
+
 Disadvantages: (Cohen, E and Hoffman, J)
 - Complexity limitations – don’t make it overwhelming. 
 - Updates are essential – to keep the project up to date. 
