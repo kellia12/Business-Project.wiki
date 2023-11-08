@@ -17,7 +17,7 @@ Disadvantages: (Cohen, E and Hoffman, J)
 
 3. Would you recommend using it in full or even just parts of it for your project (and why)?
 
-I would recommend using 
+I would recommend implementing a hybrid approach to our project that combines features of both Kanban and Scrum methodologies. This approach uses strengths of Kanban's visual board and continuous flow of tasks, allowing for flexibility and adaptability in managing project tasks. While also integrating Scrum's structured sprint cycles to provide a framework for setting specific timeframes and regular sprint planning, which can be beneficial for meeting our milestone deadlines and ensuring timely progress.
 
 
 
